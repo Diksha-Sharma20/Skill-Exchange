@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register - SkillBridge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript file -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>JOIN SKILLBRIDGE</h1>
+    <p>Start Your Skill-Sharing Journey</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html"> Skills</a>
+    <a href="register.html"
+    class="active">Register</a>
+     <a href="contact.html">contact</a>
+</nav>
+
+<div class="box">
+
+    <h2>Student Registration Form</h2>
+
+    <p>
+        Enter your details and tell us about your skills.
+        Join our student skill-sharing community.
+    </p>
+
+    <form id="registrationForm">
+
+        <!-- Personal Details -->
+
+        <h3>Personal Details</h3>
+
+        <p>
+            Student Name:<br>
+            <input type="text"
+                   name="studentName"
+                   placeholder="Enter your full name"
+                   required>
+        </p>
+
+        <p>
+            Student ID:<br>
+            <input type="text"
+                   name="studentID"
+                   placeholder="Enter your student ID"
+                   required>
+        </p>
+
+        <p>
+            Student Email:<br>
+            <input type="email"
+                   name="email"
+                   placeholder="Enter your email address"
+                   required>
+        </p>
+
+        <p>Gender:</p>
+
+        <input type="radio"
+               name="gender"
+               value="Male"
+               required>
+        Male
+
+        <input type="radio"
+               name="gender"
+               value="Female">
+        Female
+
+        <input type="radio"
+               name="gender"
+               value="Other">
+        Other
+
+        <p>
+            Mobile Number:<br>
+            <input type="tel"
+                   name="mobile"
+                   placeholder="Enter 10-digit mobile number"
+                   pattern="[0-9]{10}"
+                   title="Enter a 10-digit mobile number"
+                   required>
+        </p>
+
+        <p>
+            Date of Birth:<br>
+            <input type="date"
+                   name="dob"
+                   id="dob"
+                   required>
+        </p>
+
+        <p>
+            Age:<br>
+            <input type="number"
+                   name="age"
+                   id="age"
+                   placeholder="Age will be calculated"
+                   readonly>
+        </p>
+
+        <!-- Academic Details -->
+
+        <h3>Academic Details</h3>
+
+        <p>
+            College Name:<br>
+            <input type="text"
+                   name="college"
+                   placeholder="Enter college name"
+                   required>
+        </p>
+
+        <p>
+            Course Name:<br>
+            <input type="text"
+                   name="course"
+                   placeholder="Example: B.Tech CSE"
+                   required>
+        </p>
+
+        <p>
+            Branch / Department:<br>
+            <input type="text"
+                   name="branch"
+                   placeholder="Enter your department"
+                   required>
+        </p>
+
+        <p>
+            Semester:<br>
+            <select name="semester" required>
+                <option value="">Select Semester</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+                <option value="8">Semester 8</option>
+            </select>
+        </p>
+
+        <!-- Skill Details -->
+
+        <h3>Skill Details</h3>
+
+        <p>Skill Level:</p>
+
+        <input type="radio"
+               name="level"
+               value="Beginner"
+               required>
+        Beginner
+
+        <input type="radio"
+               name="level"
+               value="Intermediate">
+        Intermediate
+
+        <input type="radio"
+               name="level"
+               value="Advanced">
+        Advanced
+
+        <p>
+            What Can You Teach?<br>
+            <input type="text"
+                   name="teach"
+                   placeholder="Example: Python, Drawing"
+                   required>
+        </p>
+
+        <p>
+            What Do You Want to Learn?<br>
+            <input type="text"
+                   name="learn"
+                   placeholder="Example: HTML, Video Editing"
+                   required>
+        </p>
+
+        <p>Preferred Learning Mode:</p>
+
+        <input type="radio"
+               name="mode"
+               value="Online"
+               required>
+        Online
+
+        <input type="radio"
+               name="mode"
+               value="Offline">
+        Offline
+
+        <p>Preferred Learning Time:</p>
+
+        <input type="radio"
+               name="time"
+               value="Morning"
+               required>
+        Morning
+
+        <input type="radio"
+               name="time"
+               value="Afternoon">
+        Afternoon
+
+        <input type="radio"
+               name="time"
+               value="Evening">
+        Evening
+
+        <p>
+            Short Introduction:<br>
+            <textarea name="intro"
+                      rows="4"
+                      cols="35"
+                      placeholder="Tell us about yourself and your interests"
+                      required></textarea>
+        </p>
+
+        <!-- Consent -->
+
+        <p>
+            <input type="checkbox"
+                   name="consent"
+                   id="consent"
+                   required>
+
+            I confirm that the information provided is correct.
+        </p>
+
+        <!-- JavaScript Message -->
+
+        <p id="formMessage"></p>
+
+        <!-- Buttons -->
+
+        <p>
+            <input type="submit" value="Register Now">
+
+            <input type="reset" value="Reset Form">
+        </p>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>Thank You for Joining SkillBridge!</p>
+
+    <p>
+        <a href="https://www.lpu.in/">
+            Lovely Professional University
+        </a>
+    </p>
+</footer>
+
+</body>
+</html>

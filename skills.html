@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Find students who can teach the skills you want to learn.">
+
+    <title>Skills | Student Skill Exchange</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="small">
+    <h1>STUDENT SKILL EXCHANGE</h1>
+</header>
+
+<nav aria-label="Main navigation">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html" aria-current="page">Skills</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<main class="wrap">
+
+    <section>
+        <h2>Example of Skill Exchange</h2>
+
+        <p>See how students can teach one skill and learn another.</p>
+
+        <div class="scroll">
+            <table>
+
+                <caption>
+                    Who can teach what, and who wants to learn what
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th>S.No.</th>
+                        <th>Student Name</th>
+                        <th>Can Teach</th>
+                        <th>Want to Learn</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr><td>1</td><th>Aditya</th><td>Python</td><td>HTML</td></tr>
+                    <tr><td>2</td><th>Tushar</th><td>Public Speaking</td><td>JavaScript</td></tr>
+                    <tr><td>3</td><th>Karan</th><td>Graphic Design</td><td>Python</td></tr>
+                    <tr><td>4</td><th>Simran</th><td>HTML</td><td>Graphic Design</td></tr>
+                    <tr><td>5</td><th>Rahul</th><td>Java</td><td>Public Speaking</td></tr>
+                    <tr><td>6</td><th>Priya</th><td>Excel</td><td>Python</td></tr>
+                    <tr><td>7</td><th>Arjun</th><td>Video Editing</td><td>HTML</td></tr>
+                    <tr><td>8</td><th>Mehak</th><td>JavaScript</td><td>Excel</td></tr>
+                    <tr><td>9</td><th>Harpreet</th><td>Communication</td><td>Java</td></tr>
+                    <tr><td>10</td><th>Neha</th><td>Python</td><td>Video Editing</td></tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="4">10 students · 9 different skills</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+        </div>
+    </section>
+
+
+    <section>
+
+        <h2>Find a Skill Match</h2>
+
+        <p>
+            Enter the skill you want to learn.
+            JavaScript will find students who can teach that skill.
+        </p>
+
+        <label for="skillInput">Skill You Want to Learn</label>
+
+        <input
+            type="text"
+            id="skillInput"
+            placeholder="Example: Python">
+
+        <button class="btn" type="button" onclick="findSkillMatch()">
+            Find Match
+        </button>
+
+        <div id="matchResult" class="result"></div>
+
+    </section>
+
+
+    <section>
+        <h2>Join the Exchange</h2>
+
+        <p>
+            Want to be in this list?
+            Register and share your skills with other students.
+        </p>
+
+        <a class="btn" href="register.html">Register Here</a>
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="thanks">
+        <h2><i>THANK YOU</i></h2>
+
+        <h4>
+            <a href="https://www.lpu.in/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LOVELY PROFESSIONAL UNIVERSITY
+            </a>
+        </h4>
+    </div>
+
+    <small>
+        &copy; 2026 Student Skill Exchange · CSE326 Group Project
+    </small>
+
+</footer>
+
+</body>
+</html>
